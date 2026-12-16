@@ -41,8 +41,8 @@ Implementasi **Lexical Analyzer (Tokenizer)** menggunakan bahasa pemrograman Go 
 
 1. _Clone_ repository ini ke direktori lokal, lalu masuk ke folder proyek:
    ```bash
-   git clone <url-repository-github-kalian>
-   cd <nama-folder-repository>
+   git clone https://github.com/dimaskuy/go-cpp-validator
+   cd go-cpp-validator
    ```
 2. Jika belum ada `go.mod` di folder, jalankan inisialisasi modul sekali:
    ```bash
