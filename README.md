@@ -12,9 +12,9 @@ Implementasi **Lexical Analyzer (Tokenizer)** menggunakan bahasa pemrograman Go 
 
 ```text
 .
-├── docs/
-│   └── hasil-running      # Hasil Run Program
-│   └── modulDFA           # Rancangan manual State Transition Diagram DFA
+├── docs/                      # File PDF untuk Tugas
+│   └── hasil-running.pdf      # Hasil Run Program
+│   └── modulDFA.pdf           # Rancangan manual State Transition Diagram DFA
 ├── test/
 │   ├── accept.cpp             # Contoh input valid
 │   └── reject.cpp             # Contoh input tidak valid
