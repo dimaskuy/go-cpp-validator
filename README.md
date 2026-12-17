@@ -56,7 +56,7 @@ Implementasi **Lexical Analyzer (Tokenizer)** menggunakan bahasa pemrograman Go 
 Jalankan program melalui terminal dengan menyertakan argumen berupa _path_ menuju berkas `.cpp` yang ingin diuji:
 
 ```bash
-go run . <test/accept.cpp> (atau <test/accept.cpp>)
+go run . <test/accept.cpp> (atau <test/reject.cpp>)
 ```
 
 ---
